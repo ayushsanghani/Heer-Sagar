@@ -193,7 +193,7 @@ function Home() {
           </p>
         </div>
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {services.slice(0, 6).map((s) => (
+          {services.slice(0, 3).map((s) => (
             <article
               key={s.title}
               className="group rounded-2xl border border-border bg-card p-7 shadow-soft transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-card"
